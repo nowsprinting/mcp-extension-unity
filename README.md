@@ -49,7 +49,7 @@ Recommend filtering by `assemblyNames`, `categoryNames`, `groupNames`, and `test
 
 | Field               | Type    | Description                                                    |
 |---------------------|---------|----------------------------------------------------------------|
-| `success`           | boolean | `true` if all tests passed                                     |
+| `success`           | boolean | `passCount > 0 && failCount == 0 && inconclusiveCount == 0`    |
 | `passCount`         | number  | Number of passing tests                                        |
 | `failCount`         | number  | Number of failing tests                                        |
 | `inconclusiveCount` | number  | Number of inconclusive tests                                   |
